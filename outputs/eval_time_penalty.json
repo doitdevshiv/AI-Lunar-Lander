@@ -1,0 +1,46 @@
+{
+  "mode": "time_penalty",
+  "episodes": 20,
+  "mean_raw_reward": 241.95626813289059,
+  "std_raw_reward": 19.68950498205336,
+  "min_raw_reward": 206.51021406942104,
+  "max_raw_reward": 277.3020256474516,
+  "mean_length": 408.2,
+  "solved_rate": 1.0,
+  "outcomes": {
+    "landed": 20,
+    "crashed": 0,
+    "hovered": 0
+  },
+  "mean_wrapped_reward": 219.55588658675225,
+  "scores": [
+    265.634,
+    225.914,
+    248.115,
+    245.045,
+    252.908,
+    223.421,
+    239.447,
+    238.772,
+    221.967,
+    241.313,
+    277.302,
+    206.51,
+    218.296,
+    275.69,
+    218.164,
+    270.408,
+    225.957,
+    247.776,
+    253.727,
+    242.759
+  ],
+  "clip": {
+    "mp4": "clips/05_time_penalty_landing.mp4",
+    "gif": "clips/05_time_penalty_landing.gif",
+    "recorded_episode_index": 9,
+    "recorded_episode_score": 241.31,
+    "recorded_episode_length": 392,
+    "recorded_episode_outcome": "landed"
+  }
+}

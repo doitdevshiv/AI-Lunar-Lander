@@ -1,0 +1,46 @@
+{
+  "mode": "baseline",
+  "episodes": 20,
+  "mean_raw_reward": 276.4993949439396,
+  "std_raw_reward": 19.646285106876395,
+  "min_raw_reward": 242.64113384100702,
+  "max_raw_reward": 311.95751541957486,
+  "mean_length": 271.45,
+  "solved_rate": 1.0,
+  "outcomes": {
+    "landed": 20,
+    "crashed": 0,
+    "hovered": 0
+  },
+  "mean_wrapped_reward": null,
+  "scores": [
+    291.16,
+    274.731,
+    276.116,
+    273.848,
+    293.979,
+    250.131,
+    290.748,
+    274.915,
+    260.746,
+    270.266,
+    311.958,
+    242.641,
+    253.115,
+    308.601,
+    249.671,
+    301.59,
+    257.092,
+    275.072,
+    293.111,
+    280.499
+  ],
+  "clip": {
+    "mp4": "clips/02_baseline_landing.mp4",
+    "gif": "clips/02_baseline_landing.gif",
+    "recorded_episode_index": 7,
+    "recorded_episode_score": 274.91,
+    "recorded_episode_length": 275,
+    "recorded_episode_outcome": "landed"
+  }
+}

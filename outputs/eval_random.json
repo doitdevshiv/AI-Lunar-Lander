@@ -1,0 +1,27 @@
+{
+  "mode": "random",
+  "episodes": 10,
+  "mean_raw_reward": -209.3398111805107,
+  "std_raw_reward": 131.72679891516046,
+  "min_raw_reward": -403.6313904700351,
+  "max_raw_reward": 14.893455208119804,
+  "mean_length": 98.1,
+  "solved_rate": 0.0,
+  "outcomes": {
+    "landed": 0,
+    "crashed": 10,
+    "hovered": 0
+  },
+  "scores": [
+    -197.143,
+    -403.631,
+    -134.746,
+    -210.028,
+    14.893,
+    -308.853,
+    -81.113,
+    -294.922,
+    -90.005,
+    -387.851
+  ]
+}
